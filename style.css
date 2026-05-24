@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+@keyframes fondodebikinni {
+    from {
+        background-position: 70000%;
+    }
+
+    to {
+        background-position: 0%;
+    }
+}
+
+#paisatge {
+    position: absolute;
+    background-image: url('./bob.webp');
+    height: 100%;
+    width: 100%;
+    animation: fondodebikinni 120s infinite linear;
+}
+
+.grid {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+#vidas {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 10;
+    display: flex;
+    gap: 8px;
+    font-size: 38px;
+    color: #ff2d55;
+    text-shadow: 0 3px 0 #ffffff, 0 5px 12px rgba(0, 0, 0, 0.35);
+}
+
+#alert {
+    position: fixed;
+    top: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    margin: 0;
+    color: #ffffff;
+    font-size: 34px;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.75);
+}
+
+.vini {
+    background-image: url('./patrici.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 214px;
+    width: 133px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.hamburguesa {
+    background-image: url('./imagen-1265_.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 164px;
+    width: 160px;
+    position: absolute;
+    bottom: -55px;
+    left: 100%;
+}
+
+.espatula {
+    background-image: url('./espátula.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 164px;
+    width: 160px;
+    position: absolute;
+    bottom: -55px;
+    left: 100%;
+}
